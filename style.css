@@ -1,0 +1,172 @@
+body {
+    background-color: #0f0b21;
+    font-family: Cooper black;
+}
+
+.navbar-logo {
+    width: 30%;
+    height: 80px;
+}
+
+.container-fluid {
+    background-color: #0f0b21;
+}
+
+.navbar {
+    width: 100%;
+    z-index: 1;
+    /* position: sticky; */
+    position: fixed;
+    background-color: #0f0b21;
+
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 44px;
+    font-weight: bold;
+    
+}
+
+.caro-img {
+
+    width: 99%;
+    height: 626px;
+    background-size: cover;
+}
+
+
+#sidebar {
+     width: 100%;
+    position: sticky; 
+    background: #ffffff;
+    margin-top: 100px;
+    height: 500px;
+    border-radius: 20px;
+    padding: 20px;
+    overflow-y: auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+#sidebar h5 {
+    background: #f1f1f1;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+
+#sidebar h5:hover {
+    background: #65659a;
+    color: white;
+    transform: translateX(5px);
+    cursor: pointer;
+}
+
+
+.active-brand {
+    background: #ff4c60 !important;
+    color: white !important;
+}
+
+#showAllBtn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff4c60, #ff2e4d);
+    color: white;
+    font-weight: bold;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+
+#showAllBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 76, 96, 0.4);
+}
+
+
+#showAllBtn.active-all {
+    background: #1a1a2e;
+}
+
+select {
+ width: 300px;
+ height: 40px;
+}
+
+.footer-container {
+    margin-top: 200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #ff4c60;
+}
+
+.footer p,
+.footer a {
+    font-size: 14px;
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin: 6px 0;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 70%;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 10px 15px;
+    border: none;
+    background: #ff4c60;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background: #ff2e4d;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.footer{
+    margin-top: 200px;
+}
+
+.card img{
+    height: 350px;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+  
+}

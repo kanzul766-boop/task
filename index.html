@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <div id="tsparticles" class="container">
+        <div class="row">
+            <div class="col-9">
+   
+                <div id="allCards" class="mt-2 row row-cols-1 row-cols-md-3 g-4"></div>
+            </div>
+            
+            </div>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="footer-container">
+
+
+            <div>
+                <h3>Phantom Store</h3>
+                <p>Your one-stop shop for trendy products.</p>
+            </div>
+
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">Shop</a>
+                <a href="#">Cart</a>
+                <a href="#">Contact</a>
+            </div>
+
+
+            <div>
+                <h3>Customer Support</h3>
+                <a href="#">FAQ</a>
+                <a href="#">Returns</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+
+
+            <div class="newsletter">
+                <h3>Subscribe</h3>
+                <p>Get latest updates</p>
+                <input type="email" placeholder="Enter email">
+                <button>Subscribe</button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Phantom Store | All Rights Reserved
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script>
+        function JewelleryProduct(src, name, description, price) {
+            this.src = src;
+            this.name = name;
+            this.description = description;
+            this.price = price;
+        }
+        var necklace1 = new JewelleryProduct(
+            "./img/neclace1.webp",
+            "Solitaire Necklace",
+            "Dainty gold-plated solitaire sparkle necklace.",
+            450
+        );
+
+        var necklace2 = new JewelleryProduct(
+            "./img/neclace3.jpg",
+            "Elegant Pearl Necklace",
+            "Beautiful pearl-style elegant necklace for parties.",
+            600
+        );
+
+        var necklace3 = new JewelleryProduct(
+            "./img/neclace2.webp",
+            "Golden Charm Necklace",
+            "Stylish golden charm necklace for daily wear.",
+            520
+        );
+        var necklaces = [necklace1, necklace2, necklace3];
+        var allCards = document.getElementById("allCards");
+
+        function renderCards(products) {
+            allCards.innerHTML = "";
+
+            for (var i = 0; i < products.length; i++) {
+                allCards.innerHTML += `
+            <div class="col">
+                <div class="card h-100">
+                    <img src="${products[i].src}" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">${products[i].name}</h5>
+                        <p class="card-text">${products[i].description}</p>
+                        <h6>Rs ${products[i].price}</h6>
+                    </div>
+                </div>
+            </div>
+        `;
+            }
+        }
+
+        renderCards(necklaces);
+    </script>
+</body>
+
+</html>
